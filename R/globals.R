@@ -5,4 +5,4 @@ utils::globalVariables(c("error", "L0", "L1", "R0", "R1", "chain",
                          "thinning", "row_nr", "Case_ID", "infector",
                          ".", "start_of_exposure", "new_row_nr",
                          "end_of_exposure", "last_negative", "first_positive",
-                         "symptom_onset", "xloc", "case_var"))
+                         "symptom_onset", "xloc", "case_var", "id"))
